@@ -1,50 +1,134 @@
-# Welcome to your Expo app 👋
+# AZ Streak
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+AZ Streak is a motivational habit tracker built with React Native and Expo.
+The app helps users stay consistent by logging simple daily wins like drinking water, training, running, and writing a short note, then turning those actions into a streak.
 
-## Get started
+## Why This App
 
-1. Install dependencies
+The core idea is simple:
 
-   ```bash
-   npm install
-   ```
+> It is not about being perfect. It is about not breaking the streak.
 
-2. Start the app
+AZ Streak was designed to make consistency feel lightweight, personal, and motivating instead of overwhelming.
 
-   ```bash
-   npx expo start
-   ```
+## Features
 
-In the output, you'll find options to open the app in a
+- Daily streak tracking based on completed days
+- Quick logging for water intake, workouts, and running
+- Daily journal and workout note fields
+- Coach-driven motivation with different personalities
+- Onboarding flow for choosing the motivational style
+- History screen with recent activity logs
+- Persistent local storage with Zustand + AsyncStorage
+- Custom premium coach flow with photo and personalized phrases
+- Haptic feedback and smooth animations for a more engaging experience
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Coach Styles
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Users can choose the tone that pushes them forward:
 
-## Get a fresh project
+- `Flow Coach`: calm, steady, supportive motivation
+- `Savage Coach`: intense, direct, high-energy pressure
+- `Anime Coach`: playful training-mode inspiration
+- `Custom Coach`: personalized avatar and custom motivational phrases
 
-When you're ready, run:
+## Tech Stack
 
-```bash
-npm run reset-project
+- React Native
+- Expo
+- Expo Router
+- TypeScript
+- Zustand
+- AsyncStorage
+- React Native Reanimated
+- Expo Haptics
+
+## Project Structure
+
+```text
+app/
+  (tabs)/
+    today.tsx
+    history.tsx
+    settings.tsx
+  onboarding/
+  premium/
+src/
+  content/
+  lib/
+  store/
+  theme/
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Getting Started
 
-## Learn more
+### 1. Install dependencies
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+npm install
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### 2. Start the development server
 
-## Join the community
+```bash
+npx expo start
+```
 
-Join our community of developers creating universal apps.
+From there, you can run the app in:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- Expo Go
+- Android emulator
+- iOS simulator
+- Web
+
+## Available Scripts
+
+```bash
+npm run start
+npm run android
+npm run ios
+npm run web
+npm run lint
+```
+
+## How The Streak Works
+
+A day can be completed after the user logs at least one meaningful action, such as:
+
+- drinking water
+- marking a workout
+- marking a run
+- writing a workout note
+- writing a journal note
+
+Once the day is submitted, the streak increases if the previous completed day was yesterday.
+
+## Storage
+
+The app stores data locally on the device, including:
+
+- current streak
+- daily logs
+- selected coach
+- custom coach configuration
+
+## Design Direction
+
+AZ Streak focuses on:
+
+- fast daily input
+- emotional motivation
+- simple habit consistency
+- a clean mobile-first experience
+
+## Roadmap Ideas
+
+- calendar-based history view
+- notifications and reminder scheduling
+- richer progress insights
+- premium expansion
+- cloud sync / account support
+
+## Author
+
+Built by [Matheus Azevedo](https://github.com/azevdoDev).
